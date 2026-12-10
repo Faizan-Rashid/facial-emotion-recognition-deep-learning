@@ -12,7 +12,6 @@ class efficientnet_b1_gcvit_xxtiny_hybrid(nn.Module):
     # efficientnet_b1 part
     self.efficientnet_features = efficientnet_b1.features
     self.efficientnet_pool = efficientnet_b1.avgpool
-    self.efficientnet_b1_features = efficientnet_b1.classifier[1].in_features
 
     # gcvit_xxtiny part
     self.gcvit_xxtiny = gcvit_xxtiny
