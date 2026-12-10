@@ -15,9 +15,8 @@ class efficientnet_b1_gcvit_xxtiny_hybrid(nn.Module):
 
     # gcvit_xxtiny part
     self.gcvit_xxtiny = gcvit_xxtiny
-    self.gcvit_xxtiny_features = gcvit_xxtiny.head.in_features
 
-    # classifier
+    # classifier 
     self.classifier = nn.Sequential(
     nn.Dropout(p=0.2, inplace=True),
     nn.Linear(in_features=self.efficientnet_b1_features + self.gcvit_xxtiny_features,
