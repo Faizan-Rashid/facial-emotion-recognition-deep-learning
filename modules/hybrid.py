@@ -22,8 +22,8 @@ class efficientnet_b1_gcvit_xxtiny_hybrid(nn.Module):
     self.classifier = nn.Sequential(
     nn.Dropout(p=0.2, inplace=True),
     nn.Linear(in_features=self.efficientnet_classifier_in_features + self.gcvit_classifier_in_features,
-          out_features=num_classes,
-          bias=True)
+              out_features=num_classes,
+              bias=True)
     )
 
   def forward(self, x):
